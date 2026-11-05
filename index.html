@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Póster en Capas - Daft Punk</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+
+  <!-- Contenedor del póster -->
+  <main class="poster-container">
+
+    <!-- Capa 1: Fondo -->
+    <div id="capa-fondo" class="capa">
+      <img src="/capa-fondo.png" alt="Fondo">
+    </div>
+
+    <!-- Capa 2: Forma (Círculo) -->
+    <div id="capa-forma" class="capa">
+      <img src="/capa-forma.png" alt="Forma base">
+    </div>
+
+    <!-- Capa 3: Detalle (Cascos Daft Punk) -->
+    <div id="capa-detalle" class="capa">
+      <img src="/capa-detalle.png" alt="Cascos Daft Punk">
+    </div>
+
+    <!-- Capa 4: Título (Daft Punk) -->
+    <div id="capa-titulo" class="capa">
+      <img src="/capa-titulo.png" alt="Título Daft Punk">
+    </div>
+
+  </main>
+
+  <!-- Elementos de interacción y depuración -->
+  <div id="cursor"></div>
+  <div id="target"></div>
+
+  <!-- Panel informativo de coordenadas normalizadas -->
+  <div class="debug-panel">
+    <p>Norm X: <span id="norm-x">0.00</span></p>
+    <p>Norm Y: <span id="norm-y">0.00</span></p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
