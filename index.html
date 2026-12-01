@@ -5,6 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Póster en Capas - Daft Punk</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <style>
+    /* Capa 2: círculo hecho con CSS */
+    .circulo {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 55%;              /* tamaño respecto al póster */
+      aspect-ratio: 1;         /* siempre igual de alto que de ancho */
+      translate: -50% -50%;    /* lo centra */
+      border-radius: 50%;
+      background: #c8282d;     /* rojo como el título */
+    }
+  </style>
 </head>
 <body>
 
@@ -18,7 +32,7 @@
 
     <!-- Capa 2: Forma (Círculo) -->
     <div id="capa-forma" class="capa">
-      <img src="/capa-forma.png" alt="Forma base">
+      <div class="circulo"></div>
     </div>
 
     <!-- Capa 3: Detalle (Cascos Daft Punk) -->
